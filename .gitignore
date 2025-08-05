@@ -1,0 +1,6 @@
+*.csv
+*.xlsx
+*.npy
+
+docs_cache/
+
